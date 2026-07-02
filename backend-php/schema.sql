@@ -1,0 +1,14 @@
+CREATE DATABASE IF NOT EXISTS checklist_inteligente;
+USE checklist_inteligente;
+
+CREATE TABLE IF NOT EXISTS proveedores (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  nombre VARCHAR(100) NOT NULL,
+  telefono VARCHAR(50) NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS productos (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  nombre VARCHAR(100) NOT NULL,
+  stock INT NOT NULL
+);
